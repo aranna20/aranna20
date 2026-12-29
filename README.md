@@ -45,7 +45,7 @@ April 2025 – September 2025 | Kolkata, India
 ## Education
 
 - **Master of Commerce (Accounting & Finance)** — Netaji Subhas Open University, 2024
-- **Bachelor of Commerce (Honours)** — University of Calcutta, 2021
+- **Bachelor of Commerce (General)** — University of Calcutta, 2021
 
 ## Certifications & Learning
 
