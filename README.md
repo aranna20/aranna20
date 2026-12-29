@@ -1,6 +1,6 @@
 # Hi, I'm Arannayava Debnath
 
-**Aspiring Data Analyst | Business Intelligence | MIS & Reporting**
+**Aspiring Data Analyst | Business Intelligence **
 
 Based in Kolkata, India | M.Com (Accounting & Finance)
 
